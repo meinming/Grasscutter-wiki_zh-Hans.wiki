@@ -10,8 +10,8 @@
 1. 运行 `java -jar grasscutter.jar`
    1. 这将在您的工作目录中创建附加的目录。
 2. 将下面的文件复制到以下目录：(文件源 ->`目标`)
-   1. [Resources(游戏资源)](https://github.com/Koko-boya/Grasscutter_Resources)](https://github.com/Koko-boya/Grasscutter_Resources) -> `resources`
-   2. [The Keystore File(证书文件)](https://github.com/Grasscutters/Grasscutter/blob/main/keystore.p12)(https://github.com/Grasscutters/Grasscutter/blob/main/keystore.p12) -> `keystore.p12`
+   1. [Resources(游戏资源)](https://github.com/Koko-boya/Grasscutter_Resources) -> `resources`
+   2. [The Keystore File(证书文件)](https://github.com/Grasscutters/Grasscutter/blob/main/keystore.p12) -> `keystore.p12`
    3. **注意**：如果您正在项目的根目录中运行（即，您从GitHub克隆了项目，并且正在该文件夹中运行服务器），这些文件将已经存在。
 3. 运行 `java -jar grasscutter.jar -handbook`
    1. 这是在命令行中使用(了解)`名称->ID`所需要的。
@@ -21,7 +21,7 @@
    2. Linux：确保使用过`sudo ufw allow 22102` , `sudo ufw allow 443` , `sudo ufw allow 80` , And `sudo ufw allow 8888`（开放22102,443,80端口，译者注）
 5. 运行`java -jar grasscutter.jar`
    1. （虽然很明显，但是）请让这个在后台运行
-6. 继续去[[连接](https://github.com/meinming/Grasscutter-wiki_zh-Hans/wiki/_new?wiki%5Bname%5D=_Sidebar#%E8%BF%9E%E6%8E%A5)](#连接)
+6. 继续去[连接](https://github.com/meinming/Grasscutter-wiki_zh-Hans/wiki/_new?wiki%5Bname%5D=_Sidebar#%E8%BF%9E%E6%8E%A5)](#连接)
 
 # 连接
 
