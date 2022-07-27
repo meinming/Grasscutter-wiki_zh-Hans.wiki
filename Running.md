@@ -21,7 +21,7 @@
    2. Linux：确保使用过`sudo ufw allow 22102` , `sudo ufw allow 443` , `sudo ufw allow 80` , And `sudo ufw allow 8888`（开放22102,443,80端口，译者注）
 5. 运行`java -jar grasscutter.jar`
    1. （虽然很明显，但是）请让这个在后台运行
-6. 继续去[连接](https://github.com/meinming/Grasscutter-wiki_zh-Hans/wiki/_new?wiki%5Bname%5D=_Sidebar#%E8%BF%9E%E6%8E%A5)](#连接)
+6. 继续去[连接](https://github.com/meinming/Grasscutter-wiki_zh-Hans/wiki/Running#连接)
 
 # 连接
 
